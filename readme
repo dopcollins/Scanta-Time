@@ -1,0 +1,138 @@
+🎅 Scan-ta Time
+
+Scan-ta Time is a fun iOS app that lets Santa judge your Christmas spirit — not your age 🎄
+Using ARKit face tracking, the app scans your smile, calculates your Spirit Age, and drops gifts accordingly.
+
+The bigger the smile, the better the gifts 🎁
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+✨ Concept
+
+Santa has upgraded from paper lists to face scanning.
+
+Instead of asking how old you are, Scan-ta Time:
+
+Scans your face
+
+Measures your smile percentage
+
+Assigns you a Christmas Spirit Age
+
+Drops gifts based on that spirit level
+
+All processing happens locally on device — no photos are stored.
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+🎭 Spirit Age Levels
+Smile Percentage    Spirit Level    Result
+0–25%    😈 Grinch    Coal only
+26–50%    😐 Holiday Skeptic    Socks
+51–75%    😄 Jolly Good Fellow    Choose 1 gift
+76–100%    🥹 Cindy Lou Who Level    Choose any 2 gifts
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+
+🎁 Gift Rules
+😈 Grinch
+
+🪨 Coal only
+
+No interaction
+
+😐 Holiday Skeptic
+
+🧦 Socks only
+
+Single drop animation
+
+😄 Jolly Good Fellow
+
+Choose ONE gift:
+
+💾 SSD
+
+🔊 Speaker
+
+💵 Money
+
+🥹 Cindy Lou Who Level
+
+Choose ANY TWO gifts:
+
+💵 Money
+
+💻 MacBook
+
+📱 iPhone
+
+⌚ Apple Watch
+
+📱 iPad
+
+📱 App Flow
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+Swipe to Start
+Festive intro screen with swipe gesture
+
+Scan Spirit
+Face scan using ARKit with live smile meter
+
+Detecting Spirit Age
+Animated loading screen for suspense
+
+Gift Drop
+Gifts appear based on detected spirit level
+→ Option to scan the next person
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+🛠️ Tech Stack
+
+SwiftUI – UI & navigation
+
+ARKit – Face tracking & smile detection
+
+MVVM architecture – Clean separation of logic
+
+SF Symbols & animations – UI polish
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+🧠 Smile Detection Logic
+
+Smile percentage is calculated using ARKit blendshapes:
+
+Smile % = average(mouthSmileLeft, mouthSmileRight) × 100
+
+
+This value is mapped to a predefined Spirit Age category.
+
+⚠️ This is a playful metric, not real emotion or age detection.
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+🔐 Privacy
+
+No photos stored
+
+No face data saved
+
+All processing happens on-device
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+⏱️ Hackathon Scope
+
+Built as a solo project
+
+Focused on UX, creativity, and clarity
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+🚀 Future Improvements
+
+Add sounds when gifts are delivered
+
+Group scans & party mode
+
+<----------------------------------------------------------------------------------------------------------------------------------------------------------->
+🎄 Why Scan-ta Time?
+
+Because Christmas isn’t about how old you are —
+it’s about how much joy you bring ✨
